@@ -38,3 +38,15 @@ I already migrate for those two databases. To create databases, just use `update
 **List Image 2 : UserManagement Project**
 
 ![image](https://github.com/meliora-solution/MultiTenantIdentityUser/assets/150670966/cda7220e-2a64-4003-8f68-2ac9a0a5e051)
+
+## Run Application
+
+* UserManagement is single startup project.
+* BlazorServerEasyStock is multiple startaup project. It needs web api project to run.
+
+**List Image 3 : Multiple Startup Project**
+
+![image](https://github.com/meliora-solution/MultiTenantIdentityUser/assets/150670966/d111a6ad-e42b-4e59-982c-c5d85ede51e1)
+
+*Web Api project should run before BlazorServerEasyStock.*
+
