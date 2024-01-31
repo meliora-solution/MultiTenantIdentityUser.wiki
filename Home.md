@@ -18,12 +18,15 @@ There is one field that I really want to add to base Identity user class, DateCr
 
 ## Create Databases
 
-I already migrate for those two databases. To create databases, just use `update-database` command.
+I already migrate for those two databases. To create databases, just use `update-database` command.  Please do not apply migration for  IdentityUser100DbContext because this database will be created automatically along with Authp tables when running UserManagement project.
 
-### Create IdentityUser100.
-* Select IdentityUser100 for default project.
-* on package manager console enter this command `PM> update-database -context "IdentityUser100DbContext"`
-![image](https://github.com/meliora-solution/MultiTenantIdentityUser/assets/150670966/7c0e58f4-113a-40f8-abb4-ce0b853498f4)
+### Create EasyStockDb.
+* Select EasyStockDb for default project.
+* on package manager console enter this command `PM> update-database -context "EasyStockDbContext"`
 
+**List Image 1: Create EasyStock Database**
 
+![image](https://github.com/meliora-solution/MultiTenantIdentityUser/assets/150670966/f89f1721-bde9-4fad-b645-afe6d4c2fcbb)
+
+## Create UserManagement Blazor project.
 
