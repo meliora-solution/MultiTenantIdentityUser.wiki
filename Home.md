@@ -11,7 +11,6 @@ But After working with it for quite sometime, it turns out that not only that th
 
 ## DataLayer
 
-[click here for more detail](https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer){:target="_blank"}
 
 <a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer" target="_blank">click here for more detail</a>
 
