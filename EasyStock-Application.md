@@ -1,0 +1,1 @@
+This application is frontend aplication to web api project
