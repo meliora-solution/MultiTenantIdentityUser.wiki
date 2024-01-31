@@ -42,7 +42,7 @@ I already migrate for those two databases. To create databases, just use `update
 ## Run Application
 
 * UserManagement is single startup project.
-* BlazorServerEasyStock is multiple startaup project. It needs web api project to run.
+* BlazorServerEasyStock is multiple startup projects. It needs web api project to run.
 
 **List Image 3 : Multiple Startup Project**
 
