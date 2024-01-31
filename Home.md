@@ -33,6 +33,8 @@ I already migrate for those two databases. To create databases, just use `update
 
 ## Create UserManagement Blazor project.
 
+<a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/UserManagement-Project" target="_blank">click here for more detail</a>
+
 **List Image 2 : UserManagement Project*
 
 * I am using `https://www.fluentui-blazor.net/` template for this project.
