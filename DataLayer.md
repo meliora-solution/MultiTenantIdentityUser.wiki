@@ -135,8 +135,9 @@ namespace EasyStockDb.Context
 }
 ```
 
-### 
-Multitenant Contact Entity Design.  For every Entity class needs inherit form IDataKeyFilterReadWrite.
+### Multitenant Contact Entity Design.
+For every Entity class needs inherit form IDataKeyFilterReadWrite.
+
 ```
 namespace EasyStockDb.Entity
 {
