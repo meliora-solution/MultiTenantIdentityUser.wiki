@@ -41,8 +41,11 @@ I already migrate for those two databases. To create databases, just use `update
 
 ## Run Application
 
-* UserManagement is single startup project.
-* BlazorServerEasyStock is multiple startup projects. It needs web api project to run.
+* UserManagement is single startup project.  The purpose of the project is mainly for management, creating tenant, inviteuser, create roles.
+* BlazorServerEasyStock is multiple startup projects. It needs web api project to run. As the name implies, this project is related to EasyStock, create contact, product.
+
+
+Initially UserManagement Project should be run first to create IdentityUser database. This will create `IdentityUserDb100Authp` SqlServer database in (localdb). 
 
 **List Image 3 : Multiple Startup Project**
 
