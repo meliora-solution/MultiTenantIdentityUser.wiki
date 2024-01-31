@@ -12,8 +12,6 @@ But After working with it for quite sometime, it turns out that not only that th
 ## <a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer" target="_blank">DataLayer</a>
 
 
-<a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer" target="_blank">DataLayer</a>
-
 There is one field that I really want to add to base Identity user class, DateCreated.  So I can know when is the user first join as a user.  There are two databases I created.
 
 * IdentityUser100. This database is a customize AspNetCore IdentityUser.
@@ -31,9 +29,7 @@ I already migrate for those two databases. To create databases, just use `update
 
 ![image](https://github.com/meliora-solution/MultiTenantIdentityUser/assets/150670966/f89f1721-bde9-4fad-b645-afe6d4c2fcbb)
 
-## Create UserManagement Blazor project.
-
-<a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/UserManagement-Project" target="_blank">click here for more detail</a>
+## <a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/UserManagement-Project" target="_blank">UserManagement </a>
 
 * I am using `https://www.fluentui-blazor.net/` template for this project.
 * Choose Authentication Type : Invidual Accounts.
