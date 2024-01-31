@@ -16,6 +16,14 @@ There is one field that I really want to add to base Identity user class, DateCr
 * IdentityUser100. This database is a customize AspNetCore IdentityUser.
 * EasyStock. The EasyStock database serves as the implementation ground for the multitenancy feature in the stock application example.
 
+## Create Databases
+
+I already migrate for those two databases. To create databases, just use `update-database` command.
+
+### Create IdentityUser100.
+* Select IdentityUser100 for default project.
+* on package manager console enter this command `PM> update-database -context "IdentityUser100DbContext"`
+![image](https://github.com/meliora-solution/MultiTenantIdentityUser/assets/150670966/7c0e58f4-113a-40f8-abb4-ce0b853498f4)
 
 
 
