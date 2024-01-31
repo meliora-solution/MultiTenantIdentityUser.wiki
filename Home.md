@@ -53,3 +53,4 @@ Initially UserManagement Project should be run first to create IdentityUser data
 
 *Web Api project should run before BlazorServerEasyStock.*
 
+## <a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/To-Do-List" target="_blank">TO DO</a>
