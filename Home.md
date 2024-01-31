@@ -9,10 +9,10 @@ After working with it for some time, I discovered its capabilities extending bey
 
 But After working with it for quite sometime, it turns out that not only that this library can be use for single identity for multiple projects but also can be use for multitenancy.
 
-## DataLayer
+## <a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer" target="_blank">DataLayer</a>
 
 
-<a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer" target="_blank">click here for more detail</a>
+<a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer" target="_blank">DataLayer</a>
 
 There is one field that I really want to add to base Identity user class, DateCreated.  So I can know when is the user first join as a user.  There are two databases I created.
 
