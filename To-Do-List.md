@@ -3,6 +3,7 @@
 ### Edit UserManagement project 
 
 * Edit InviteUser.razor so user can be given roles from multiple selection available.
+* Create,Update Roles
 
 ### Issue with user.HasPermission with EasyStock.  
 
@@ -27,5 +28,5 @@ if (result.IsSuccessStatusCode)
 }
 ``` 
 
-* Create Roles
+
 
