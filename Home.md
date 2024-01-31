@@ -1,2 +1,21 @@
-# AuthPermissions.AspNetCore With Blazor NET.8
+# Unified User Identity with Authp for Multitenant Blazor Applications
+
+This project aims to establish a unified user identity for multitenant environments across multiple projects and create a simple example of the implementation of Authp. The implementation relies on the AuthPermissions.AspNetCore library developed by John P Smith, available at https://github.com/JonPSmith/AuthPermissions.AspNetCore.
+
+## Background 
+
+Initially, I just want to have single user identity database for multiple projects. "I came across the Authp library and explored its potential for my use case. 
+After working with it for some time, I discovered its capabilities extending beyond single identity, even embracing multitenancy.
+
+But After working with it for quite sometime, it turns out that not only that this library can be use for single identity for multiple projects but also can be use for multitenancy.
+
+## DataLayer
+
+There is one field that I really want to add to base Identity user class, DateCreated.  So I can know when is the user first join as a user.  There are two databases I created.
+
+* IdentityUser100. This database is a customize AspNetCore IdentityUser.
+* EasyStock. The EasyStock database serves as the implementation ground for the multitenancy feature in the stock application example.
+
+
+
 
