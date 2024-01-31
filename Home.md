@@ -11,12 +11,14 @@ But After working with it for quite sometime, it turns out that not only that th
 
 ## DataLayer
 
+[click here for more detail](https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer){:target="_blank"}
+
 There is one field that I really want to add to base Identity user class, DateCreated.  So I can know when is the user first join as a user.  There are two databases I created.
 
 * IdentityUser100. This database is a customize AspNetCore IdentityUser.
 * EasyStock. The EasyStock database serves as the implementation ground for the multitenancy feature in the stock application example.
 
-## Create Databases
+### Create Databases
 
 I already migrate for those two databases. To create databases, just use `update-database` command.  Please do not apply migration for  IdentityUser100DbContext because this database will be created automatically along with Authp tables when running UserManagement project.
 
