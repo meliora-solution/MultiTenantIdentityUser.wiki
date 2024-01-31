@@ -30,3 +30,10 @@ I already migrate for those two databases. To create databases, just use `update
 
 ## Create UserManagement Blazor project.
 
+**List Image 2 : UserManagement Project*
+
+* I am using `https://www.fluentui-blazor.net/` template for this project.
+* Choose Authentication Type : Invidual Accounts.
+* Interactive Render Mode = None
+
+![image](https://github.com/meliora-solution/MultiTenantIdentityUser/assets/150670966/cda7220e-2a64-4003-8f68-2ac9a0a5e051)
