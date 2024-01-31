@@ -1,0 +1,1 @@
+This Web Application will manager user, create tenant, invite user, accepting invitation.
