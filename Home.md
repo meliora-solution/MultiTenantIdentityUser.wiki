@@ -13,6 +13,8 @@ But After working with it for quite sometime, it turns out that not only that th
 
 [click here for more detail](https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer){:target="_blank"}
 
+<a href="https://github.com/meliora-solution/MultiTenantIdentityUser/wiki/DataLayer" target="_blank">click here for more detail</a>
+
 There is one field that I really want to add to base Identity user class, DateCreated.  So I can know when is the user first join as a user.  There are two databases I created.
 
 * IdentityUser100. This database is a customize AspNetCore IdentityUser.
