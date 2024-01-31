@@ -16,7 +16,7 @@ After UserManagement project is created then do the following.
 
 * Reference the AuthpServices class project.
 * Examine program.cs and appsettings.json to identify added configurations.
-* In the "Pages" folder, create the "HomeController" folder and "TenantAdminController."
+* In the "Pages" folder, create the "HomeUI" folder and "TenantAdminUI."
 * Add "TenantCreate.razor" in the "HomeController" folder. This user interface, TenantCreate.razor, can only be used by user who has `TenantCreate` permission.
   So there are only two users who can create tenant which are `Super@g1.com`, and `AppAdmin@g1.com`.
 * Add "InviteUser.razor" and "AcceptInvitation.razor" in the "TenantAdminController."  
