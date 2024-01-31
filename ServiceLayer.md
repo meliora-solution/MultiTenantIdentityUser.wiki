@@ -1,0 +1,1 @@
+The projects on ServiceLayer are used in the UserManagement,webApi and EasyStock project.
