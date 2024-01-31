@@ -1,4 +1,11 @@
-# Database Contexts.
+In the DataLayer I created three projects.
+
+* CodeFirstDbDesign. This project is blazor application for creating Migration and Update database for IdentityUser100 and EasyStockDb class projects.
+* IdentityUser100. This project will be used by UserManagement project to create UserIdentity tables.
+* EasyStockDb.  This project create EasyStockContextDb for creating tables for EasyStock Project.
+
+
+## Database Contexts.
 
 There Are two database contexts created for the implementation of Authp.
 
